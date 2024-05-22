@@ -1,4 +1,4 @@
 Welcome to the semesterproject-4 also known as **Shape Wars!**
 
 # Demo
-https://github.com/MidnightRocket/AsteroidsFX/assets/45201103/4984aac3-fdaa-4239-88a2-1cec913453d9
+https://github.com/MidnightRocket/AsteroidsFX/assets/45201103/61de6a83-c861-44fc-b9d9-ed04d05ea9c1
